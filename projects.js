@@ -11,7 +11,7 @@ const projects = [
     "aspectRatio": 1.3333333333333333,
     "previewStart": 8,
     "previewDuration": 18,
-    "cover": "https://i.vimeocdn.com/video/2231910808-7a7e002eab2ce2d6ae863b30f397a782669e8f3e33bc1f7930134cf0cfe31814-d_1280?region=us",
+    "cover": "/assets/wallpaper-jury-title.svg",
     "year": 2026,
     "location": "London · Paris · Norway",
     "displayCategory": "Editorial · Jury Series",
