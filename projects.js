@@ -571,7 +571,7 @@ const projects = [
     "aspectRatio": 1.7777777777777777,
     "previewStart": 8,
     "previewDuration": 20,
-    "cover": "https://i.vimeocdn.com/video/2231927166-4a160d6b7d8f91bd8d240f85589ac45f99e6056b00486e520c2679d328deae36-d_1280?region=us",
+    "cover": "/assets/alibaba-mould-lab-cover.svg",
     "location": "Denmark",
     "year": 2026,
     "displayCategory": "Brand Documentary",
