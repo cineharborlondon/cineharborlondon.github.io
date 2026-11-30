@@ -3,6 +3,51 @@ const projects = [
   {
     "collection": "branded-content",
     "kind": "video",
+    "title": "Wallpaper* China — Design Awards 2026",
+    "slug": "wallpaper-design-awards-2026",
+    "url": "/editorial-wallpaper-design-awards-2026.html",
+    "vimeo": "1251120709",
+    "vimeoHash": "1b0563159d",
+    "aspectRatio": 1.3333333333333333,
+    "previewStart": 8,
+    "previewDuration": 18,
+    "cover": "https://i.vimeocdn.com/video/2231910808-7a7e002eab2ce2d6ae863b30f397a782669e8f3e33bc1f7930134cf0cfe31814-d_1280?region=us",
+    "year": 2026,
+    "location": "London · Paris · Norway",
+    "displayCategory": "Editorial · Jury Series",
+    "description": "Four portraits of the Wallpaper* China Design Awards 2026 jury, filmed in London, Paris and Norway.",
+    "videoTitle": "Madelon Vriesendorp",
+    "videoTitleProminent": true,
+    "showVideoTitles": true,
+    "images": [],
+    "relatedVideoGroups": [
+      {
+        "videos": [
+          {
+            "vimeo": "1251120712",
+            "vimeoHash": "5abbeaf6f8",
+            "title": "Luca Pronzato",
+            "aspectRatio": 1.3333333333333333
+          },
+          {
+            "vimeo": "1251120708",
+            "vimeoHash": "2666236731",
+            "title": "Émilie Hammen",
+            "aspectRatio": 1.3333333333333333
+          },
+          {
+            "vimeo": "1251120711",
+            "vimeoHash": "508c15c795",
+            "title": "Kjetil Thorsen",
+            "aspectRatio": 1.3333333333333333
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "collection": "branded-content",
+    "kind": "video",
     "title": "SmallRig × Simon Reay — Interview",
     "vimeo": "1232913765",
     "vimeoHash": "ad09c9621d",
