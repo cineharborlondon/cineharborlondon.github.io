@@ -2507,6 +2507,84 @@ const projects = [
   {
     "collection": "photography",
     "kind": "photo",
+    "title": "Alibaba.com × Meekco — Buyer Story",
+    "slug": "alibaba-meekco-buyer-story",
+    "url": "/photography-alibaba-meekco-buyer-story.html",
+    "location": "UK",
+    "year": 2026,
+    "displayCategory": "Campaign Photography",
+    "contentOrder": 7.5,
+    "description": "Campaign photography for Alibaba.com’s Buyer Story series, featuring Rishi Madhani, founder of British kitchenware brand Meekco.\n\nColourful lunchboxes and playful portraits capture the personality behind the brand. Selected photographs were featured on the exhibition wall at Alibaba.com’s CoCreate 2026.",
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/d/10gxxtF53mHQrxVPvInbDOQYJtMYd86hm=w2400",
+        "small": "https://lh3.googleusercontent.com/d/10gxxtF53mHQrxVPvInbDOQYJtMYd86hm=w960",
+        "width": 960,
+        "height": 640,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 1"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1S2uvVV-YC-WZ9FsG56BXaA85cy9UoH8k=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1S2uvVV-YC-WZ9FsG56BXaA85cy9UoH8k=w960",
+        "width": 960,
+        "height": 720,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 2"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1dhWDO0tE_zuCBImiYpIpyOOuMULLf_G8=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1dhWDO0tE_zuCBImiYpIpyOOuMULLf_G8=w960",
+        "width": 960,
+        "height": 720,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 3"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1xsXJSSSxGeZrI2KueuRxeLAtQvPlxz1i=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1xsXJSSSxGeZrI2KueuRxeLAtQvPlxz1i=w960",
+        "width": 960,
+        "height": 1280,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 4"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/19dki3UVU5SB3IRi911elwfvuiz3uh0ef=w2400",
+        "small": "https://lh3.googleusercontent.com/d/19dki3UVU5SB3IRi911elwfvuiz3uh0ef=w960",
+        "width": 960,
+        "height": 640,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 5"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1wuZ5t_V3PZ9nCAwPFGS4saumB0-V-719=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1wuZ5t_V3PZ9nCAwPFGS4saumB0-V-719=w960",
+        "width": 960,
+        "height": 1280,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 6"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1Hl71iSvCbPGnEXEGn_mofSRaNFI4OIeZ=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1Hl71iSvCbPGnEXEGn_mofSRaNFI4OIeZ=w960",
+        "width": 960,
+        "height": 1440,
+        "alt": "Rishi Madhani and Meekco kitchenware — campaign photography 7"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1bEszgZlHWaBB32cHUib6qbKVZbXdvTUA=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1bEszgZlHWaBB32cHUib6qbKVZbXdvTUA=w960",
+        "width": 960,
+        "height": 600,
+        "alt": "Alibaba.com CoCreate 2026 — Meekco exhibition wall design"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/d/1cbmukKh-w3z1oWH5gUhxJI1vjNcQpeM9=w2400",
+        "small": "https://lh3.googleusercontent.com/d/1cbmukKh-w3z1oWH5gUhxJI1vjNcQpeM9=w960",
+        "width": 960,
+        "height": 720,
+        "alt": "Alibaba.com CoCreate 2026 — Meekco exhibition installation"
+      }
+    ],
+    "cover": "https://lh3.googleusercontent.com/d/10gxxtF53mHQrxVPvInbDOQYJtMYd86hm=w960"
+  },
+  {
+    "collection": "photography",
+    "kind": "photo",
     "title": "Hanshow — Retail Technology Show",
     "slug": "hanshow-retail-technology-show",
     "url": "/photography-hanshow-retail-technology-show.html",
