@@ -29,9 +29,9 @@ if (document.querySelector('#work-viewport')) initPortfolio();
 function initPortfolio() {
   const categories = [
     { id: 'fashion', label: 'FASHION' },
-    { id: 'films', label: 'FILMS' },
-    { id: 'commercials', label: 'COMMERCIALS' },
     { id: 'branded-content', label: 'EDITORIAL' },
+    { id: 'commercials', label: 'COMMERCIALS' },
+    { id: 'films', label: 'FILMS' },
     { id: 'photography', label: 'PHOTOGRAPHY' },
   ];
   const viewport = document.querySelector('#work-viewport');
